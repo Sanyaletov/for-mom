@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Для мамы ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="falling-container"></div>
+
+<div class="card">
+    <h1 id="mainQuestion">Мамочка, уделишь минутку? 🌸</h1>
+    <div class="buttons" id="btnGroup">
+        <button class="yes" onclick="sayYes()">Да ✨</button>
+        <button class="no" onmouseover="runAway(this)">Нет 🙄</button>
+    </div>
+    
+    <div id="loveMessage">
+        <h2>Мам, ты самая лучшая! ❤️</h2>
+        <p>Спасибо тебе за всё. Я тебя очень сильно люблю!</p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+<audio id="bgMusic" src="mom_song.mp3"></audio>
+
+</body>
+</html>
